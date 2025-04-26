@@ -205,6 +205,14 @@ services:
       - sites:/home/frappe/frappe-bench/sites
       - logs:/home/frappe/frappe-bench/logs
 
+  service1:
+    image: frappe/erpnext:latest
+    platform: linux/arm64
+
+  service2:
+    image: frappe/erpnext:latest
+    platform: linux/arm64
+
 volumes:
   db-data:
   redis-queue-data:
